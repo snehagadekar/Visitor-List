@@ -28,7 +28,7 @@ function VisitorPage() {
   };
 
   return (
-    <div style={{border:"1px solid black", height:"300px", borderRadius:"10px"}}>
+    <div style={{border:"1px solid black", height:"400px", borderRadius:"10px"}}>
       <h1>Visitor Check-In</h1>
       
       <div>
