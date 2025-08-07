@@ -16,7 +16,7 @@ function EventPage() {
   };
 
   return (
-    <div style={{border:"1px solid black",height:"400px",borderRadius:"10px"}}>
+    <div style={{border:"1px solid black",height:"460px",borderRadius:"10px"}}>
       <h1>Event Info Manager</h1>
       
       <div>
